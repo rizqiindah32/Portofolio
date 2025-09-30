@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizqi Indah Pratiwi - IT Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'warm-brown': '#8B4513',
+                        'brunette': '#A0522D',
+                        'coffee': '#D2B48C',
+                        'mocha': '#DEB887',
+                        'caramel': '#F4A460'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Updated CSS variables to warm brown tones */
+        :root {
+            --warm-brown: #8B4513;
+            --brunette: #A0522D;
+            --coffee: #D2B48C;
+            --mocha: #DEB887;
+            --caramel: #F4A460;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--coffee);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, var(--warm-brown), var(--brunette));
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(135deg, var(--brunette), var(--caramel));
+        }
+
+        /* Smooth animations */
+        * {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Updated gradient text to brown tones */
+        .gradient-text {
+            background: linear-gradient(135deg, var(--warm-brown), var(--brunette));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            background-size: 200% 200%;
+            animation: gradient-shift 4s ease infinite;
+        }
+
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        /* Floating animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Elegant button effects */
+        .elegant-button {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .elegant-button::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.6s;
+        }
+
+        .elegant-button:hover::before {
+            left: 100%;
+        }
+
+        /* Updated soft glow to brown tones */
+        .soft-glow {
+            box-shadow: 0 4px 20px rgba(139, 69, 19, 0.2);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .soft-glow:hover {
+            box-shadow: 0 8px 30px rgba(139, 69, 19, 0.3);
+        }
+
+        /* Professional pulse animation */
+        @keyframes professional-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .professional-pulse {
+            animation: professional-pulse 2s ease-in-out infinite;
+        }
+
+        /* Updated background to warm brown gradient */
+        body {
+            background: linear-gradient(135deg, #F5F5DC 0%, #F4E4BC 50%, #E6D3A3 100%);
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-b border-warm-brown/20">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <!-- Updated logo colors to brown gradient -->
+                        <div class="w-10 h-10 rounded-full overflow-hidden">
+                            <img src="FOTO PORTOFOLIO.jpg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <span class="font-bold text-xl gradient-text">Rizqi Indah Pratiwi</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <!-- Updated navigation links to brown hover color -->
+                    <a href="#about" class="text-gray-600 hover:text-warm-brown transition-colors font-medium">About</a>
+                    <a href="#experience" class="text-gray-600 hover:text-warm-brown transition-colors font-medium">Experience</a>
+                    <a href="#projects" class="text-gray-600 hover:text-warm-brown transition-colors font-medium">Projects</a>
+                    <a href="#contact" class="text-gray-600 hover:text-warm-brown transition-colors font-medium">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 relative overflow-hidden">
+        <!-- Updated floating elements to brown tones -->
+        <div class="absolute top-20 left-10 w-32 h-32 bg-gradient-to-br from-warm-brown/20 to-brunette/20 rounded-full blur-3xl"></div>
+        <div class="absolute top-40 right-20 w-24 h-24 bg-gradient-to-br from-brunette/20 to-caramel/20 rounded-full blur-2xl"></div>
+        <div class="absolute bottom-20 left-20 w-40 h-40 bg-gradient-to-br from-mocha/20 to-warm-brown/20 rounded-full blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-3 text-gray-600">
+                            <!-- Updated pulse dot to brown color -->
+                            <div class="w-2 h-2 bg-warm-brown rounded-full professional-pulse"></div>
+                            <span class="font-medium">Hello, I'm</span>
+                        </div>
+                        <h1 class="text-5xl lg:text-7xl font-bold leading-tight">
+                            <span class="gradient-text">Rizqi Indah</span>
+                            <br />
+                            <span class="text-gray-800">Pratiwi</span>
+                        </h1>
+                        <!-- Updated subtitle color to brown -->
+                     <p class="text-2xl text-warm-brown font-semibold">Information Technology Graduate</p>
+                        <p class="text-lg text-gray-600 leading-relaxed max-w-lg">
+                         Experienced in building web applications using Laravel, JavaScript, and MySQL. 
+                         Skilled in modern tools such as Git, VS Code, and Microsoft Office, with strong teamwork and communication skills.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-4">
+    <!-- Tombol Download CV + Dropdown -->
+    <div x-data="{ open: false }" class="relative">
+         <button 
+        @click="open = !open"
+        class="elegant-button bg-gradient-to-r from-warm-brown to-brunette 
+               hover:from-brunette hover:to-caramel text-white px-8 py-4 
+               rounded-lg text-lg font-semibold soft-glow flex items-center gap-2">
+        📄 Download CV
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" 
+             fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" 
+                  d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"/>
+        </svg>
+    </button>
+
+    <!-- Dropdown -->
+    <div x-show="open" x-transition 
+         class="absolute mt-2 w-48 bg-white border border-warm-brown/20 
+                rounded-lg shadow-lg overflow-hidden z-50">
+
+        <!-- Link CV -->
+        <a href="cv_indah_indo.pdf" download 
+           class="block px-4 py-2 text-gray-700 hover:bg-warm-brown/10">
+           📑 CV Bahasa Indonesia
+        </a>
+            <a href="cv_english.pdf" 
+               class="block px-4 py-2 text-gray-700 hover:bg-warm-brown/10">
+               🌍 CV English
+            </a>
+        </div>
+    </div>
+</div>
+
+
+                    <div class="flex items-center gap-8">
+                       
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative float-animation">
+                        <!-- Updated profile card to brown gradient -->
+                     <div class="w-80 h-80 mx-auto rounded-2xl overflow-hidden shadow-2xl soft-glow">
+                         <img src="FOTO PORTOFOLIO.jpg" alt="Profile" class="w-full h-full object-cover">
+                            </div>
+                        <!-- Updated decorative elements to brown tones -->
+                        <div class="absolute -top-4 -right-4 w-8 h-8 bg-gradient-to-br from-caramel to-warm-brown rounded-lg flex items-center justify-center">
+                            ⭐
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 w-6 h-6 bg-gradient-to-br from-brunette to-caramel rounded-lg"></div>
+                        <div class="absolute top-1/2 -left-8 w-4 h-4 bg-gradient-to-br from-warm-brown to-brunette rounded-full"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="flex items-center justify-center gap-3 mb-4">
+                    <span class="text-4xl">🎓</span>
+                    <h2 class="text-4xl lg:text-5xl font-bold">
+                        <span class="gradient-text">About Me</span>
+                    </h2>
+                </div>
+                <p class="text-xl text-gray-600">Professional journey and expertise</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Updated card borders to brown tones -->
+                <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-all duration-300 hover:shadow-xl soft-glow rounded-xl bg-white/50">
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-bold text-gray-800 flex items-center gap-2">
+                            💼 Professional Background
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed">
+                            I'm a dedicated IT fresh graduate from Universitas Muhammadiyah Yogyakarta with comprehensive
+                            experience in web development. My academic foundation combined with practical internship experience
+                            has equipped me with strong technical skills in modern web technologies.
+                        </p>
+                        <p class="text-gray-600 leading-relaxed">
+                            I specialize in full-stack development with expertise in Laravel, JavaScript, and database management.
+                            My approach focuses on creating scalable, user-friendly applications that solve real-world problems
+                            with elegant design and robust functionality.
+                        </p>
+                        <div class="flex items-center gap-2 text-gray-600">
+                            📍 <span>Batang, Indonesia</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-all duration-300 hover:shadow-xl soft-glow rounded-xl bg-white/50">
+    <div class="space-y-6">
+        <h3 class="text-2xl font-bold text-gray-800 flex items-center gap-2">
+            💻 Technical Expertise
+        </h3>
+        <div class="space-y-4">
+            <!-- Frontend -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-warm-brown rounded-full"></span>
+                    Frontend Development
+                </h4>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gradient-to-r from-warm-brown/20 to-warm-brown/10 text-warm-brown border border-warm-brown/30 px-3 py-1 rounded-full text-sm">HTML</span>
+                    <span class="bg-gradient-to-r from-warm-brown/20 to-warm-brown/10 text-warm-brown border border-warm-brown/30 px-3 py-1 rounded-full text-sm">CSS</span>
+                    <span class="bg-gradient-to-r from-warm-brown/20 to-warm-brown/10 text-warm-brown border border-warm-brown/30 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                    <span class="bg-gradient-to-r from-warm-brown/20 to-warm-brown/10 text-warm-brown border border-warm-brown/30 px-3 py-1 rounded-full text-sm">UI/UX</span>
+                </div>
+            </div>
+
+            <!-- Framework -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-brunette rounded-full"></span>
+                    Framework
+                </h4>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gradient-to-r from-brunette/20 to-brunette/10 text-amber-800 border border-brunette/30 px-3 py-1 rounded-full text-sm">Laravel</span>
+                    <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">Flutter</span>
+                     <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">PHP</span>
+                </div>
+            </div>
+
+            <!-- Database -->
+<div>
+    <h4 class="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+        <span class="w-2 h-2 bg-caramel rounded-full"></span>
+        Database
+    </h4>
+    <div class="flex flex-wrap gap-2">
+        <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">MySQL</span>
+        <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">phpMyAdmin</span>
+    </div>
+</div>
+
+            <!-- Tools -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-caramel rounded-full"></span>
+                    Tools & Software
+                </h4>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">Git</span>
+                    <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">VS Code</span>
+                    <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">Microsoft Office</span>
+                     <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">Excel</span>
+                    
+                    <!-- <span class="bg-gradient-to-r from-caramel/20 to-caramel/10 text-amber-900 border border-caramel/30 px-3 py-1 rounded-full text-sm">Excel Certiport</span> -->
+                </div>
+            </div>
+
+            <!-- Collaboration -->
+            <div>
+                <h4 class="font-semibold text-gray-800 mb-3 flex items-center gap-2">
+                    <span class="w-2 h-2 bg-amber-600 rounded-full"></span>
+                    Collaboration
+                </h4>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-gradient-to-r from-amber-200/50 to-amber-100/30 text-amber-900 border border-amber-300 px-3 py-1 rounded-full text-sm">Teamwork</span>
+                    <span class="bg-gradient-to-r from-amber-200/50 to-amber-100/30 text-amber-900 border border-amber-300 px-3 py-1 rounded-full text-sm">Communication</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <!-- Updated section background to coffee tone -->
+    <section id="experience" class="py-20 px-6 bg-coffee/30">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span class="gradient-text">Experience</span>
+                </h2>
+                <p class="text-xl text-gray-600">My professional journey</p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- Updated experience cards to brown borders and badges -->
+                <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-colors rounded-xl bg-white/70">
+                    <div class="space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Web Developer Final Project</h3>
+                                <p class="text-warm-brown font-medium">Anasera Center Pusat Terapi Tumbuh Kembang Anak</p>
+                            </div>
+                            <span class="border border-warm-brown text-warm-brown px-4 py-2 rounded-full text-sm w-fit">Mar 2025 - Jul 2025</span>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Developed and maintained a comprehensive website using full-stack technologies including HTML, CSS,
+                            JavaScript, Laravel, and MySQL. Implemented user-friendly interfaces and responsive design principles
+                            to enhance user experience.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Laravel</span>
+                            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">MySQL</span>
+                            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">JavaScript</span>
+                            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-colors rounded-xl bg-white/70">
+                    <div class="space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Internship FrontEnd Developer</h3>
+                                <p class="text-warm-brown font-medium">
+                                    Dinas Komunikasi Informatika dan Persandian Kota Yogyakarta
+                                </p>
+                            </div>
+                            <span class="border border-warm-brown text-warm-brown px-4 py-2 rounded-full text-sm w-fit">Jun 2024 - Aug 2024</span>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                            Provided technical support and assistance in web development projects. Collaborated with the
+                            development team to maintain and update government websites, ensuring optimal performance and user
+                            accessibility.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-brunette/10 text-amber-800 px-3 py-1 rounded-full text-sm">Technical Support</span>
+                            <span class="bg-brunette/10 text-amber-800 px-3 py-1 rounded-full text-sm">Web Maintenance</span>
+                            <span class="bg-brunette/10 text-amber-800 px-3 py-1 rounded-full text-sm">Team Collaboration</span>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-colors rounded-xl bg-white/70">
+                    <div class="space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Master Ceremony, New Student Orientation</h3>
+                                <p class="text-warm-brown font-medium">MATAF TI - Head of the Consumption Division</p>
+                            </div>
+                            <span class="border border-warm-brown text-warm-brown px-4 py-2 rounded-full text-sm w-fit">Sep 2022</span>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                             Manage and coordinate food and beverage needs for participants and committee members during MATAF activities.Manage the budget, planning, and distribution of food and beverages to ensure they are delivered on time and in the right quantities.
+                             Work with other divisions to support the smooth running of the event as a whole
+                        </p>
+                    </div>
+                </div>
+
+                <div class="p-8 border-2 border-warm-brown/20 hover:border-warm-brown/50 transition-colors rounded-xl bg-white/70">
+                    <div class="space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-800">Master Ceremony, New Student Orientation</h3>
+                                <p class="text-warm-brown font-medium">MATAF Teknik - Health Staff</p>
+                            </div>
+                            <span class="border border-warm-brown text-warm-brown px-4 py-2 rounded-full text-sm w-fit">Sep 2022</span>
+                        </div>
+                        <p class="text-gray-600 leading-relaxed">
+                             Provide first aid to participants and committee members who experience health problems. Coordinate with other committee members to ensure the safety and health of participants during the event
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span class="gradient-text">Featured Projects and Certificates</span>
+                </h2>
+                <p class="text-xl text-gray-600">Some of my recent work and certificates</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Updated project cards to brown color scheme -->
+               <!-- Project Card -->
+<div class="group overflow-hidden border-2 border-warm-brown/20 hover:border-warm-brown/50 
+            transition-all duration-300 hover:shadow-lg rounded-xl bg-white/50">
+    <div class="aspect-video bg-gradient-to-br from-warm-brown/20 to-brunette/20 
+                flex items-center justify-center">
+        <img src="Profile.jpg" alt="Profile" class="object-cover w-full h-full">
+    </div>
+    <div class="p-6 space-y-4">
+        <h3 class="text-xl font-bold text-gray-800">Internship FrontEnd Developer - Dinas Komunikasi Informatika dan Persandian Kota Yogyakarta</h3>
+        <p class="text-gray-600"> Developed front-end web-based monitoring systems using HTML, CSS, and JavaScript to digitalize manual processes, improving 
+efficiency and data security.
+ Collaborated with UI/UX and backend teams and actively participated in stakeholder meetings.</p>
+  <div class="flex flex-wrap gap-2">
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">HTML</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">CSS</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">JavaScript</span>
+             <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Tailwind</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Figma</span>
+        </div>
+        <button 
+            onclick="openModal('Profile.jpg')" 
+            class="w-full border border-warm-brown text-warm-brown hover:bg-warm-brown 
+                   hover:text-white bg-transparent px-4 py-2 rounded-lg transition-colors">
+            View Project
+        </button>
+    </div>
+</div>
+
+<!-- Project Card 2 -->
+<div class="group overflow-hidden border-2 border-warm-brown/20 hover:border-warm-brown/50 
+            transition-all duration-300 hover:shadow-lg rounded-xl bg-white/50">
+    <div class="aspect-video bg-gradient-to-br from-warm-brown/20 to-brunette/20 
+                flex items-center justify-center">
+        <img src="anasera.png" alt="Anasera" class="object-cover w-full h-full">
+    </div>
+    <div class="p-6 space-y-4">
+        <h3 class="text-xl font-bold text-gray-800">Final Project -  Anasera Center Pusat Terapi Tumbuh Kembang Anak</h3>
+        <p class="text-gray-600"> Designed and developed a full-stack website (frontend and backend) using HTML, CSS, JavaScript, Laravel, and MySQL.
+ Implemented features for service management, online registration, patient reservation history, patient–administrator consultation, and data management for patients and therapists.Created a user-friendly interface with responsive design to ensure accessibility across various devices.Optimized authentication and data security systems to meet user requirements.Successfully delivered a digital platform that improved service efficiency and enhanced interaction between the therapy center and 
+parents</p>
+        <div class="flex flex-wrap gap-2">
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">HTML</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">CSS</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Modal</span>
+             <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Tailwind</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">PhpMyAdmin</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Laravek</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Php</span>
+        </div>
+        <button 
+            onclick="openModal('anasera.png')" 
+            class="w-full border border-warm-brown text-warm-brown hover:bg-warm-brown 
+                   hover:text-white bg-transparent px-4 py-2 rounded-lg transition-colors">
+            View Project
+        </button>
+    </div>
+</div>
+
+<!-- Project Card 3 -->
+<div class="group overflow-hidden border-2 border-warm-brown/20 hover:border-warm-brown/50 
+            transition-all duration-300 hover:shadow-lg rounded-xl bg-white/50">
+    <div class="aspect-video bg-gradient-to-br from-warm-brown/20 to-brunette/20 
+                flex items-center justify-center">
+        <img src="sertifikasiexcel.jpg" alt="Microsoft Excel Certificate" class="object-cover w-full h-full">
+    </div>
+    <div class="p-6 space-y-4">
+        <h3 class="text-xl font-bold text-gray-800">Microsoft Office Specialist – Excel 2019 Associate</h3>
+        <p class="text-gray-600">
+            Earned an official <strong>Microsoft Office Specialist certification</strong> 
+            in Excel 2019 Associate, validating advanced skills in spreadsheet 
+            management, formulas, data analysis, visualization, and professional reporting.
+        </p>
+        <div class="flex flex-wrap gap-2">
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Microsoft Excel</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Data Analysis</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">PivotTable</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">Reporting</span>
+        </div>
+        <button 
+            onclick="openModal('sertifikasiexcel.jpg')" 
+            class="w-full border border-warm-brown text-warm-brown hover:bg-warm-brown 
+                   hover:text-white bg-transparent px-4 py-2 rounded-lg transition-colors">
+            View Certificate
+        </button>
+    </div>
+</div>
+
+<!-- Project Card 4-->
+<div class="group overflow-hidden border-2 border-warm-brown/20 hover:border-warm-brown/50 
+            transition-all duration-300 hover:shadow-lg rounded-xl bg-white/50">
+    <div class="aspect-video bg-gradient-to-br from-warm-brown/20 to-brunette/20 
+                flex items-center justify-center">
+        <img src="perpustakaan.png" alt="Library Management System" class="object-cover w-full h-full">
+    </div>
+    <div class="p-6 space-y-4">
+        <h3 class="text-xl font-bold text-gray-800">Library Management System</h3>
+        <p class="text-gray-600">
+            A web-based <strong>library management application</strong> designed to streamline 
+            book and author management for staff, while providing borrowers with an easy way 
+            to browse the catalog, view book details, and manage their loans. 
+            The system supports <strong>role-based access</strong> with separate dashboards 
+            for staff and borrowers.
+        </p>
+        <div class="flex flex-wrap gap-2">
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">HTML</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">CSS</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">PHP</span>
+            <span class="bg-warm-brown/10 text-warm-brown px-3 py-1 rounded-full text-sm">JavaScript</span>
+        </div>
+        <button 
+            onclick="openModal('perpustakaan.png')" 
+            class="w-full border border-warm-brown text-warm-brown hover:bg-warm-brown 
+                   hover:text-white bg-transparent px-4 py-2 rounded-lg transition-colors">
+            View Project
+        </button>
+    </div>
+</div>
+
+
+<!-- Global Modal -->
+<div id="imageModal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-50">
+    <div class="relative">
+        <img id="modalImage" src="" alt="Project Full" 
+             class="max-h-[90vh] max-w-[90vw] rounded-lg shadow-lg">
+        <button onclick="closeModal()" 
+                class="absolute top-2 right-2 bg-white rounded-full px-3 py-1">✕</button>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-coffee/30">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">
+                        <span class="gradient-text">Let's Connect!</span>
+                    </h2>
+                    <p class="text-xl text-gray-600">
+                        I'm always excited to discuss new opportunities and collaborate on interesting projects. ☕
+                    </p>
+                </div>
+
+                <!-- Updated contact card to brown borders -->
+                <div class="p-8 border-2 border-warm-brown/20 rounded-xl bg-white/70">
+                    <div class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <!-- Updated contact info backgrounds to coffee tone -->
+                            <div class="flex items-center gap-4 p-4 rounded-lg bg-coffee/50">
+                                <svg class="w-6 h-6 text-warm-brown" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                                <div class="text-left">
+                                    <p class="font-medium text-gray-800">Email</p>
+                                    <p class="text-gray-600">rizqiindahprtw@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 p-4 rounded-lg bg-coffee/50">
+                                <svg class="w-6 h-6 text-warm-brown" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                                <div class="text-left">
+                                    <p class="font-medium text-gray-800">Phone</p>
+                                    <p class="text-gray-600">+62 857 6154 405</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-center gap-6">
+    <!-- Email -->
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rizqiindahprtw@gmail.com" target="_blank"
+   class="bg-warm-brown hover:bg-brunette text-white px-8 py-3 rounded-full elegant-button">
+   📧 Send Email
+</a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/rizqiindah" target="_blank"
+       class="border border-warm-brown text-warm-brown hover:bg-warm-brown hover:text-white px-8 py-3 rounded-full bg-transparent elegant-button">
+        💼 LinkedIn
+    </a>
+
+    <!-- GitHub -->
+    <a href="https://github.com/rizqiindah32" target="_blank"
+       class="border border-warm-brown text-warm-brown hover:bg-warm-brown hover:text-white px-8 py-3 rounded-full bg-transparent elegant-button">
+        🐙 GitHub
+    </a>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Updated footer background to brown gradient -->
+    <footer class="py-12 px-6 border-t border-warm-brown/20 bg-gradient-to-r from-coffee/20 to-brunette/5">
+        <div class="max-w-6xl mx-auto text-center space-y-4">
+            <div class="flex items-center justify-center gap-2 text-lg">
+                <span class="text-gray-600">Crafted with passion by</span>
+                <span class="gradient-text font-semibold">Rizqi Indah Pratiwi</span>
+            </div>
+            <p class="text-gray-600">© 2025 • Professional portfolio designed with elegance and precision</p>
+        </div>
+    </footer>
+
+    <script>
+   function openModal(imageSrc) {
+    document.getElementById('modalImage').src = imageSrc;
+    document.getElementById('imageModal').classList.remove('hidden');
+}
+function closeModal() {
+    document.getElementById('imageModal').classList.add('hidden');
+}
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/95');
+            } else {
+                nav.classList.remove('bg-white/95');
+            }
+        });
+    </script>
+</body>
+</html>
